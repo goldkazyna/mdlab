@@ -592,6 +592,12 @@
             <a href="https://mdlab.kz/articles/funkcii-prilozheniya-dlya-biznesa" class="related-link"><i class="fa-solid fa-mobile-screen"></i> Функции приложения для бизнеса</a>
             <a href="https://mdlab.kz/articles/podderzhka-mobilnogo-prilozheniya-posle-zapuska" class="related-link"><i class="fa-solid fa-screwdriver-wrench"></i> Поддержка после запуска</a>
             <a href="https://mdlab.kz/articles/kak-prodvigat-mobilnoe-prilozhenie" class="related-link"><i class="fa-solid fa-bullhorn"></i> Как продвигать приложение</a>
+            <a href="https://mdlab.kz/articles/keys-padel-kz" class="related-link"><i class="fa-solid fa-table-tennis-paddle-ball"></i> Кейс Padel KZ</a>
+            <a href="https://mdlab.kz/articles/pochemu-prilozhenie-ne-prinosit-deneg" class="related-link"><i class="fa-solid fa-sack-dollar"></i> Почему приложение не приносит денег</a>
+            <a href="https://mdlab.kz/articles/pochemu-sryvayutsya-sroki-razrabotki-prilozheniya" class="related-link"><i class="fa-solid fa-hourglass-half"></i> Почему срываются сроки</a>
+            <a href="https://mdlab.kz/articles/publikaciya-v-google-play-iz-kazahstana" class="related-link"><i class="fa-brands fa-google-play"></i> Google Play из Казахстана</a>
+            <a href="https://mdlab.kz/articles/integracii-mobilnogo-prilozheniya" class="related-link"><i class="fa-solid fa-plug"></i> Интеграции: оплата, Kaspi, 1С</a>
+            <a href="https://mdlab.kz/articles/kogda-prilozhenie-ne-nuzhno" class="related-link"><i class="fa-solid fa-circle-question"></i> Когда приложение не нужно</a>
         </div>
     </div>
 </section>

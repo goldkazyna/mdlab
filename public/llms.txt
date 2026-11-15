@@ -35,6 +35,12 @@
 - [Какие функции нужны приложению для бизнеса](https://mdlab.kz/articles/funkcii-prilozheniya-dlya-biznesa): Заказ, оплата Kaspi Pay и картой, push, бонусы, личный кабинет, админ-панель; что отложить на вторую версию.
 - [Поддержка мобильного приложения после запуска](https://mdlab.kz/articles/podderzhka-mobilnogo-prilozheniya-posle-zapuska): Обновления iOS и Android, сервер, аккаунты 99 $/25 $, что входит в поддержку, гарантия 1–6 месяцев.
 - [Как продвигать мобильное приложение](https://mdlab.kz/articles/kak-prodvigat-mobilnoe-prilozhenie): Перевод текущих клиентов, ASO, реклама установок, удержание и метрики.
+- [Кейс Padel KZ: приложение и CRM для падел-клубов](https://mdlab.kz/articles/keys-padel-kz): Приложение для игроков (бронь, оплата Kaspi, турниры, рейтинг) и CRM для клубов, Flutter, еженедельные обновления.
+- [Почему приложение не приносит денег после запуска](https://mdlab.kz/articles/pochemu-prilozhenie-ne-prinosit-deneg): Из опыта MD Lab: разработка — 30–40% успеха, остальное — маркетинг и развитие.
+- [Почему срываются сроки и бюджет разработки приложения](https://mdlab.kz/articles/pochemu-sryvayutsya-sroki-razrabotki-prilozheniya): Несогласованное ТЗ, раздувание задач, долгие согласования; как уложиться.
+- [Публикация в Google Play из Казахстана](https://mdlab.kz/articles/publikaciya-v-google-play-iz-kazahstana): Верификация без документа с ФИО и адресом, тест 14 дней и повторный круг, App Store за 2–3 дня.
+- [Интеграции приложения: оплата, Kaspi, 1С, CRM](https://mdlab.kz/articles/integracii-mobilnogo-prilozheniya): Что на самом деле сложно в каждой интеграции и как не потерять время.
+- [Когда бизнесу не нужно приложение](https://mdlab.kz/articles/kogda-prilozhenie-ne-nuzhno): Почему мы отговариваем клиентов, 4 вопроса перед заказом, что сделать вместо приложения.
 - [Сколько стоит создание сайта в Казахстане](https://mdlab.kz/articles/skolko-stoit-sozdanie-sayta): Лендинг от 200 000 ₸, корпоративный сайт от 260 000 ₸, каталог от 340 000 ₸, магазин от 500 000 ₸; из чего складывается цена, расходы после запуска.
 - [Какой сайт выбрать бизнесу](https://mdlab.kz/articles/kakoy-sayt-vybrat-dlya-biznesa): Лендинг, сайт-визитка, корпоративный сайт, каталог или интернет-магазин — отличия и как выбрать.
 - [Этапы создания сайта](https://mdlab.kz/articles/etapy-sozdaniya-sayta): Бриф, структура и прототипы, дизайн, разработка, тестирование и запуск; сроки от 5 дней до 8 недель.
