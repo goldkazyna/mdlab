@@ -109,7 +109,7 @@
             "offers": {
                 "@@type": "Offer",
                 "priceCurrency": "KZT",
-                "price": "200000",
+                "price": "100000",
                 "url": "https://mdlab.kz/sozdanie-sayta-v-almaty"
             }
         },
@@ -319,7 +319,7 @@
                     <h3 class="home-develop__title">Лендинг</h3>
                     <p class="home-develop__text">Одностраничный сайт, который ведёт посетителя к одному действию 
 — оставить заявку, купить товар, записаться на услугу. Максимум фокуса, минимум отвлечений. Идеален для рекламы, акций или запуска нового продукта.</p>
-                    <div class="home-develop__price">от 200 000  ₸</div>
+                    <div class="home-develop__price">от 100 000  ₸</div>
                 </article>
                 <article class="home-develop__item" data-aos="fade-up" data-aos-easing="ease-out-cubic" data-aos-offset="200" data-aos-duration="1000" data-aos-delay="200">
                     <div class="home-develop__icon"><i class="icon-hello-fill"></i></div>
@@ -327,7 +327,7 @@
                     <h3 class="home-develop__title">Сайт-визитка</h3>
                     <p class="home-develop__text">Небольшой сайт (обычно до 5 страниц), который кратко рассказывает о вас: 
 кто вы, что предлагаете, как с вами связаться. Отличный вариант для начинающих, фрилансеров, салонов, небольших компаний и локального бизнеса.</p>
-                    <div class="home-develop__price">от 200 000  ₸</div>
+                    <div class="home-develop__price">от 100 000  ₸</div>
                 </article>
                 <article class="home-develop__item" data-aos="fade-up" data-aos-easing="ease-out-cubic" data-aos-offset="200" data-aos-duration="1000" data-aos-delay="200">
                     <div class="home-develop__icon"><i class="icon-people-fill"></i></div>
