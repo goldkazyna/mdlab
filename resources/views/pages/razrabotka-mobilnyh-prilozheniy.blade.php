@@ -9,7 +9,7 @@
 @endphp
 
 @push('styles')
-<link rel="stylesheet" href="/assets/css/mobile-landing.css?v=1.6">
+<link rel="stylesheet" href="/assets/css/mobile-landing.css?v=1.7">
 @endpush
 
 @push('schema')
@@ -203,8 +203,8 @@
 <section class="mobile-case">
     <div class="container">
         <div class="section-header">
-            <h2>Наш проект: Padel KZ</h2>
-            <p>Приложение и CRM для падел-клубов Казахстана — сделали полностью под ключ</p>
+            <h2>Наши приложения</h2>
+            <p>Опубликованы в App Store и Google Play — можно установить и посмотреть</p>
         </div>
         <div class="case-card">
             <div class="case-card__shots">
@@ -237,6 +237,68 @@
                     <a href="https://play.google.com/store/apps/details?id=com.padelkz.app" target="_blank" rel="noopener" class="case-card__store"><i class="fa-brands fa-google-play"></i> Google Play</a>
                 </div>
             </div>
+        </div>
+        <div class="apps-grid">
+            <article class="app-card">
+                <div class="app-card__shot"><img src="/assets/img/cases/grandezza-s1.jpg" alt="Grandezza — экран приложения" loading="lazy" width="460" height="996"></div>
+                <div class="app-card__body">
+                    <div class="case-card__head">
+                        <img src="/assets/img/cases/grandezza-icon.jpg" alt="Иконка Grandezza" width="52" height="52" loading="lazy">
+                        <div>
+                            <div class="app-card__name">Grandezza</div>
+                            <div class="case-card__meta">B2B-приложение дистрибьютора</div>
+                        </div>
+                    </div>
+                    <p class="app-card__desc">Дистрибьютор кормов для животных: приложение для зоомагазинов, ветклиник и питомников.</p>
+                    <ul class="case-card__list">
+                        <li>Каталог с поиском по артикулу</li>
+                        <li>Свои цены по договору после входа по БИН</li>
+                        <li>Заказ менеджеру в пару касаний</li>
+                        <li>Подбор корма и карта «Где купить»</li>
+                    </ul>
+                    <a href="https://apps.apple.com/kz/app/id6788099813" target="_blank" rel="noopener" class="case-card__store"><i class="fa-brands fa-apple"></i> Смотреть в App Store</a>
+                </div>
+            </article>
+            <article class="app-card">
+                <div class="app-card__shot"><img src="/assets/img/cases/logexim-s1.jpg" alt="LogExim Express — экран приложения" loading="lazy" width="460" height="996"></div>
+                <div class="app-card__body">
+                    <div class="case-card__head">
+                        <img src="/assets/img/cases/logexim-icon.jpg" alt="Иконка LogExim Express" width="52" height="52" loading="lazy">
+                        <div>
+                            <div class="app-card__name">LogExim Express</div>
+                            <div class="case-card__meta">Логистика и доставка</div>
+                        </div>
+                    </div>
+                    <p class="app-card__desc">Приложение транспортной компании для клиентов, курьеров и склада.</p>
+                    <ul class="case-card__list">
+                        <li>Накладные на доставку в несколько касаний</li>
+                        <li>Статус груза от приёма до вручения</li>
+                        <li>Режимы курьера и склада: сканирование, подпись</li>
+                        <li>Накладные в PDF, вход для юрлиц по БИН</li>
+                    </ul>
+                    <a href="https://apps.apple.com/kz/app/id6773387138" target="_blank" rel="noopener" class="case-card__store"><i class="fa-brands fa-apple"></i> Смотреть в App Store</a>
+                </div>
+            </article>
+            <article class="app-card">
+                <div class="app-card__shot"><img src="/assets/img/cases/tft-travel-s1.jpg" alt="TFT travel — экран приложения" loading="lazy" width="460" height="996"></div>
+                <div class="app-card__body">
+                    <div class="case-card__head">
+                        <img src="/assets/img/cases/tft-travel-icon.jpg" alt="Иконка TFT travel" width="52" height="52" loading="lazy">
+                        <div>
+                            <div class="app-card__name">TFT travel</div>
+                            <div class="case-card__meta">Поиск и продажа туров</div>
+                        </div>
+                    </div>
+                    <p class="app-card__desc">Туроператор: цена тура видна сразу, в тенге, с вылетом из вашего города.</p>
+                    <ul class="case-card__list">
+                        <li>Вылет из 16 городов, больше 70 стран</li>
+                        <li>Фильтры отелей и горящие туры</li>
+                        <li>Заявка, ваучер и билеты в одном месте</li>
+                        <li>Документы открываются без интернета</li>
+                    </ul>
+                    <a href="https://apps.apple.com/kz/app/id6789196197" target="_blank" rel="noopener" class="case-card__store"><i class="fa-brands fa-apple"></i> Смотреть в App Store</a>
+                </div>
+            </article>
         </div>
     </div>
 </section>
