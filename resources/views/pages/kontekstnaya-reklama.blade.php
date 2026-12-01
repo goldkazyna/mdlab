@@ -68,7 +68,7 @@
                     <h1 class="hero__title">Настройка контекстной рекламы <span>в Алматы</span></h1>
                     <p class="hero__description">Создаём, настраиваем и ведём
                         контекстную рекламу, которая увеличивает
-                        количество клиентов для вашего бизнеса.</p>
+                        количество клиентов для вашего бизнеса. От 100 000 ₸ — <b>сайт-лендинг в подарок</b>.</p>
 
                     <div class="hero__contact">
                         <a href="https://wa.me/77774333822" target="_blank" rel="noopener" class="btn btn_whatsapp"><i class="fa-brands fa-whatsapp"></i>Написать в WhatsApp</a>
@@ -201,6 +201,7 @@
             <div class="row">
                 <div class="col-md-7 col-lg-8">
                     <ul class="price__list">
+                        <li><b>Сайт-лендинг в подарок</b> при заказе контекстной рекламы.</li>
                         <li>Создание контекстной рекламы фокусируется на Вашей прибыли.</li>
                         <li>Вы платите только за готовый результат.</li>
                         <li>Контекстная реклама снижает до 50% расходы на рекламу.</li>
@@ -229,8 +230,8 @@
                                 <div class="badge__labels">
                                     <span>Лучшее</span>
                                     <span>Предложение</span>
-                                    <span>40 000₸</span>
-                                    <span>Новая цена</span>
+                                    <span>100 000₸</span>
+                                    <span>+ сайт в подарок</span>
                                 </div>
                             </div>
 
