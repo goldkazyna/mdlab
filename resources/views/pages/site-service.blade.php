@@ -114,7 +114,7 @@
 @endphp
 
 @push('styles')
-<link rel="stylesheet" href="/assets/css/mobile-landing.css?v=1.5">
+<link rel="stylesheet" href="/assets/css/mobile-landing.css?v=1.6">
 @endpush
 
 @push('schema')

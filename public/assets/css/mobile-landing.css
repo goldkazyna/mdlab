@@ -1057,3 +1057,157 @@
     text-align: center;
     margin-top: 40px;
 }
+
+/* ========================================
+   КЕЙС (Padel KZ на хабе)
+======================================== */
+.mobile-case {
+    padding: 70px 0;
+    background: var(--gray-light);
+}
+
+.case-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+.case-card__shots {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.case-card__shots img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.case-card__shots img:nth-child(2) {
+    transform: translateY(-16px);
+}
+
+.case-card__head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.case-card__head img {
+    border-radius: 14px;
+}
+
+.case-card__name {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.case-card__meta {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.case-card__list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+}
+
+.case-card__list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: var(--dark);
+}
+
+.case-card__list li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.case-card__facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 26px;
+}
+
+.case-card__facts div {
+    background: var(--primary-light);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+
+.case-card__facts b {
+    display: block;
+    font-size: 20px;
+    color: var(--primary-dark);
+}
+
+.case-card__facts span {
+    font-size: 13px;
+    color: var(--gray);
+}
+
+.case-card__links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.case-card__store {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 20px;
+    border: 1px solid #dde3e8;
+    border-radius: 12px;
+    color: var(--dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.case-card__store:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+@media (max-width: 992px) {
+    .case-card {
+        grid-template-columns: 1fr;
+        padding: 24px 16px;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .mobile-case {
+        padding: 50px 0;
+    }
+
+    .case-card__facts b {
+        font-size: 17px;
+    }
+
+    .case-card__links .btn-primary-mobile {
+        width: 100%;
+        justify-content: center;
+    }
+}

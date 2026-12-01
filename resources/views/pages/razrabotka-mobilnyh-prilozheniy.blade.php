@@ -9,7 +9,7 @@
 @endphp
 
 @push('styles')
-<link rel="stylesheet" href="/assets/css/mobile-landing.css?v=1.5">
+<link rel="stylesheet" href="/assets/css/mobile-landing.css?v=1.6">
 @endpush
 
 @push('schema')
@@ -195,6 +195,48 @@
                 </div>
             </div>
             @include('partials.apps.updated')
+        </div>
+    </div>
+</section>
+
+<!-- КЕЙС -->
+<section class="mobile-case">
+    <div class="container">
+        <div class="section-header">
+            <h2>Наш проект: Padel KZ</h2>
+            <p>Приложение и CRM для падел-клубов Казахстана — сделали полностью под ключ</p>
+        </div>
+        <div class="case-card">
+            <div class="case-card__shots">
+                <img src="/assets/img/cases/padel-kz-s1.jpg" alt="Padel KZ — главный экран приложения" loading="lazy" width="460" height="996">
+                <img src="/assets/img/cases/padel-kz-s2.jpg" alt="Padel KZ — бронирование корта онлайн" loading="lazy" width="460" height="996">
+                <img src="/assets/img/cases/padel-kz-s3.jpg" alt="Padel KZ — турниры и рейтинг игроков" loading="lazy" width="460" height="996">
+            </div>
+            <div class="case-card__body">
+                <div class="case-card__head">
+                    <img src="/assets/img/cases/padel-kz-icon.jpg" alt="Иконка Padel KZ" width="64" height="64" loading="lazy">
+                    <div>
+                        <div class="case-card__name">Padel KZ</div>
+                        <div class="case-card__meta">iOS и Android · Flutter · с 2026 года</div>
+                    </div>
+                </div>
+                <ul class="case-card__list">
+                    <li>Бронирование кортов и оплата: Kaspi, карта, Apple Pay, Google Pay</li>
+                    <li>Турниры, лиги и рейтинг игроков, который пересчитывается после каждого турнира</li>
+                    <li>CRM для клубов: сетка кортов, тренеры, абонементы, касса с терминалом Kaspi</li>
+                    <li>Бронь из приложения сразу попадает в сетку администратора</li>
+                </ul>
+                <div class="case-card__facts">
+                    <div><b>4,6 ★</b><span>оценка в App Store</span></div>
+                    <div><b>~25</b><span>обновлений за полгода</span></div>
+                    <div><b>под ключ</b><span>приложение, сервер, CRM</span></div>
+                </div>
+                <div class="case-card__links">
+                    <a href="/articles/keys-padel-kz" class="btn-primary-mobile">Подробнее о проекте</a>
+                    <a href="https://apps.apple.com/kz/app/padel-kz/id6759392401" target="_blank" rel="noopener" class="case-card__store"><i class="fa-brands fa-apple"></i> App Store</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.padelkz.app" target="_blank" rel="noopener" class="case-card__store"><i class="fa-brands fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
         </div>
     </div>
 </section>
