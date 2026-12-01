@@ -65,7 +65,7 @@
         <div class="hero__content">
             <div class="container">
                 <div class="hero__body">
-                    <h1 class="hero__title">Контекстная реклама Google <span>в Казахстане</span></h1>
+                    <h1 class="hero__title">Настройка контекстной рекламы <span>в Алматы</span></h1>
                     <p class="hero__description">Создаём, настраиваем и ведём
                         контекстную рекламу, которая увеличивает
                         количество клиентов для вашего бизнеса.</p>
