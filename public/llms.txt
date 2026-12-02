@@ -81,6 +81,5 @@
 - [Доработка сайта](https://mdlab.kz/dorabotka-sayta): Доработка сайтов на любом движке.
 - [Поддержка сайта](https://mdlab.kz/podderghka-sayta): Техническая поддержка и обслуживание.
 - [Техническое задание](https://mdlab.kz/tehnicheskoe-zadaniya): Разработка ТЗ, от 65 000 ₸.
-- [Портфолио](https://mdlab.kz/gallery): Примеры выполненных работ, 300+ проектов.
 - [Блог/статьи](https://mdlab.kz/articles): Материалы о разработке и продвижении сайтов.
 - [Контакты](https://mdlab.kz/kontakty): Адрес, телефон, WhatsApp.

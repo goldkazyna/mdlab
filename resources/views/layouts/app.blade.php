@@ -16,7 +16,7 @@
     <meta name="description" itemprop="description" content="{{ $description ?? '' }}">
     <meta name="author" content="MD Lab">
     <meta name="copyright" content="mdlab.kz">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="{{ $robots ?? 'index, follow' }}">
     <link rel="canonical" href="{{ $canonical ?? 'https://mdlab.kz' . request()->getPathInfo() }}">
 
     <!-- ========================================

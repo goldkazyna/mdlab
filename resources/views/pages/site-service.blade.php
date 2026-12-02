@@ -325,10 +325,6 @@
             </a>
             @endforeach
         </div>
-
-        <div class="portfolio-more">
-            <a href="/gallery" class="btn-outline-mobile">Смотреть все работы</a>
-        </div>
     </div>
 </section>
 @endif

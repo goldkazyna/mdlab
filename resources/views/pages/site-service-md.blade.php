@@ -68,7 +68,6 @@
 @foreach($page['related'] as [$slug, $icon, $name])
 - {!! $name !!}: https://mdlab.kz/{!! $slug !!}
 @endforeach
-- Портфолио: https://mdlab.kz/gallery
 
 ## Контакты
 

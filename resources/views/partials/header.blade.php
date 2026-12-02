@@ -90,7 +90,6 @@
                             <li class="nav-main__subitem"><a itemprop="url" href="/seo-prodvighenie" class="nav-main__sublink">SEO - продвижение</a></li>
                         </ul>
                     </li>
-                    <li class="nav-main__item"><a itemprop="url" href="/gallery" class="nav-main__link">Наши работы</a></li>
                     <li class="nav-main__item"><a itemprop="url" href="/articles" class="nav-main__link">Статьи</a></li>
                     <li class="nav-main__item"><a itemprop="url" href="/#prices" class="nav-main__link">Цены</a></li>
                     <li class="nav-main__item"><a itemprop="url" href="/kontakty" class="nav-main__link">Контакты</a></li>

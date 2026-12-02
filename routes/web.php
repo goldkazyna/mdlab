@@ -175,7 +175,9 @@ Route::get('/seo-prodvighenie', function () {
 Route::get('/gallery', function () {
     return view('pages.gallery', [
         'title' => 'Наши работы по разработке сайтов | Портфолио MD Lab',
-        'description' => 'Портфолио веб-студии Modern Design Lab ⭐ 300+ проектов ⭐ Интернет-магазины, лендинги, корпоративные сайты ⭐ Смотреть работы'
+        'description' => 'Портфолио веб-студии Modern Design Lab ⭐ 300+ проектов ⭐ Интернет-магазины, лендинги, корпоративные сайты ⭐ Смотреть работы',
+        // Раздел скрыт из меню, страницу не индексируем
+        'robots' => 'noindex, follow',
     ]);
 });
 Route::get('/kontakty', function () {
